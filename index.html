@@ -2,10 +2,97 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
-</head>
-<body>
-    <h1>Usre Registration Form</h1>
-</body>
+    <meta name="viewport" content="width=<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="This page shows us all the input types in HTML"
+    />
+    <title>HTML Form Challenge</title>
+  </head>
+  <body>
+    <h1>User Registration Form</h1>
+    <form>
+      <label for="name">First Name:</label>
+      <input type="text" id="name" maxlength="20" required="true" />
+      <br />
+      <br />
+      <label for="name">Last Name:</label>
+      <input type="text" id="name" maxlength="20" />
+      <br />
+      <br />
+      <label for="pass">Password:</label>
+      <input type="password" id="pass" maxlength="20" required="true" />
+      <br />
+      <br />
+      <label for="Bio">Bio:</label>
+      <textarea name="Your Info" id="Bio" required="true"></textarea>
+      <br />
+      <br />
+      <fieldset>
+        <legend>Gender:</legend>
+        <input type="radio" id="Male" name="Gender" />
+        <label for="Male">Male</label>
+        <br />
+        <input type="radio" id="Female" name="Gender" />
+        <label for="Female">Female</label>
+        <br />
+        <input type="radio" id="Other" name="Gender" />
+        <label for="Other">Other</label>
+      </fieldset>
+      <br />
+      <fieldset>
+        <legend>Interests:</legend>
+        <input type="checkbox" id="Music" name="Interests" />
+        <label for="Music">Music</label>
+        <br />
+        <input type="checkbox" id="Sports" name="Interests" />
+        <label for="Sports">Sports</label>
+        <br />
+        <input type="checkbox" id="Reading" name="Interests" />
+        <label for="Reading">Reading</label>
+      </fieldset>
+      <br />
+      <label for="Country">Country:</label>
+      <select name="Country" id="Country" required="true">
+        <option value="USA">United States</option>
+        <option value="Canada">Canada</option>
+        <option value="Russia">Russia</option>
+        <option value="PAK">Pakistan</option>
+        <option value="Australia">Australia</option>
+        <option value="ETC">Others</option>
+      </select>
+      <br />
+      <br />
+      <label for="Colors">Preferred Colors:</label>
+      <input type="color" id="Colors" />
+      <br />
+      <br />
+      <label for="Pic">Profile Picture</label>
+      <input type="file" id="Pic" required="true" />
+      <br />
+      <br />
+      <label for="Birthdate">Birthdate:</label>
+      <input type="date" id="Birthdate" />
+      <br />
+      <br />
+      <label for="Email">Email:</label>
+      <input type="email" id="Email" required="true" maxlength="30" />
+      <br />
+      <br />
+      <label for="url">Website:</label>
+      <input type="url" id="url" />
+      <br />
+      <br />
+      <label for="search">Search:</label>
+      <input type="search" id="search" />
+      <br />
+      <br />
+      <input type="submit" />
+      <input type="reset" />
+    </form>
+  </body>
 </html>
